@@ -1,0 +1,26 @@
+# Archivos compilados
+*.js.map
+*.d.ts
+
+# Node modules
+node_modules/
+npm-debug.log
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Compilación
+dist/
+build/
+
+# Variables de entorno
+.env
+.env.local
